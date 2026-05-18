@@ -1,0 +1,90 @@
+.interview-box {
+  width: 750px;
+  padding: 35px;
+
+  background: #ffffff;
+  border-radius: 18px;
+
+  box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+  text-align: center;
+}
+
+/* QUESTION */
+.question-box {
+  padding: 15px;
+
+  background: #eef2ff;
+  border-radius: 12px;
+
+  font-weight: 600;
+  color: #1f2937;
+}
+
+/* TEXTAREA */
+textarea {
+  width: 100%;
+  height: 140px;
+
+  padding: 12px;
+
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+
+  outline: none;
+
+  font-size: 14px;
+}
+
+/* ALL BUTTONS (DEFAULT GREEN) */
+.interview-box button {
+  padding: 10px 15px;
+
+  background: #16a34a;
+  color: white;
+
+  border: none;
+  border-radius: 10px;
+
+  font-weight: bold;
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.interview-box button:hover {
+  background: #15803d;
+}
+
+/* START BUTTON */
+.start-btn {
+  background: linear-gradient(135deg, #4f46e5, #6366f1) !important;
+}
+
+/* VOICE BUTTON */
+.voice-btn {
+  background: linear-gradient(135deg, #f59e0b, #f97316) !important;
+}
+
+/* SUBMIT BUTTON */
+.submit-btn {
+  background: linear-gradient(135deg, #22c55e, #16a34a) !important;
+}
+
+/* FEEDBACK BOX */
+.feedback {
+  padding: 15px;
+
+  background: #f0fdf4;
+  border-radius: 12px;
+
+  text-align: left;
+  white-space: pre-line;
+
+  color: #111827;
+  font-size: 14px;
+}
